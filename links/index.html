@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Margi Pandya: AI/ML engineer working on VLM post-training, agentic systems and inference. Resume, LinkedIn, GitHub and contact.">
+<link rel="canonical" href="https://margipandya27.github.io/MargiPandya/links/">
+<link rel="icon" href="../images/photo_final1.jpg">
+<title>Margi Pandya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+
+/* Layout: one narrow phone-first column; identity, then link stack, then contact, then work. */
+:root {
+  --bg: #f4f6fa;
+  --surface: #ffffff;
+  --fg: #141a2b;
+  --muted: #5a6378;
+  --line: #dde2ec;
+  --accent: #2344c9;
+  --accent-fg: #ffffff;
+  --accent-soft: #e6ebfb;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0d1120; --surface: #161b2e; --fg: #e8ebf4; --muted: #9aa3b9; --line: #283049;
+  --accent: #8fa6ff; --accent-fg: #0d1120; --accent-soft: #1e2645; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0d1120; --surface: #161b2e; --fg: #e8ebf4; --muted: #9aa3b9; --line: #283049;
+  --accent: #8fa6ff; --accent-fg: #0d1120; --accent-soft: #1e2645; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; }
+.wrap { max-width: 34rem; margin: 0 auto; padding-block: 2.5rem 3rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 2rem; }
+
+header { display: flex; flex-direction: column; gap: .6rem; }
+.eyebrow { font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.4rem, 10vw, 3.2rem); line-height: 1; margin: 0; letter-spacing: -.02em; text-wrap: balance; }
+.pitch { margin: .2rem 0 0; font-size: 1.05rem; color: var(--fg); max-width: 32rem; }
+.roles { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .15rem; color: var(--muted); font-size: .92rem; }
+.roles b { color: var(--fg); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .3rem; }
+.tags span { font-family: var(--mono); font-size: .75rem; padding: .2rem .55rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+
+.links { display: flex; flex-direction: column; gap: .6rem; }
+.btn { display: flex; align-items: center; gap: .85rem; padding: .9rem 1rem; border-radius: 12px; text-decoration: none;
+  background: var(--surface); color: var(--fg); border: 1px solid var(--line); font-weight: 500; font: inherit; cursor: pointer; width: 100%; text-align: left; }
+.btn:hover { border-color: var(--accent); }
+.btn:focus-visible, .copy:focus-visible, .qr-save:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.btn svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
+.btn .label { flex: 1; min-width: 0; font-weight: 500; }
+.btn .sub { font-family: var(--mono); font-size: .75rem; opacity: .75; }
+
+h2 { font-family: var(--display); font-weight: 500; font-size: 1.15rem; margin: 0 0 .7rem; }
+.contact { display: flex; flex-direction: column; gap: .5rem; }
+.row { display: flex; align-items: center; gap: .75rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.row .k { font-family: var(--mono); font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); width: 3.6rem; flex: none; }
+.row .v { flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: all; font-variant-numeric: tabular-nums; }
+.copy { font: inherit; font-size: .8rem; padding: .3rem .7rem; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--accent); cursor: pointer; }
+.note { font-size: .85rem; color: var(--muted); margin: .4rem 0 0; }
+
+.work { display: flex; flex-direction: column; }
+.work a { display: flex; flex-direction: column; gap: .1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--fg); }
+.work a:hover .t { color: var(--accent); }
+.work .t { font-weight: 600; }
+.work .d { font-size: .9rem; color: var(--muted); }
+.work .m { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+
+.qr { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.qr canvas { width: 148px; height: 148px; border-radius: 8px; background: #fff; padding: 8px; box-sizing: border-box; border: 1px solid var(--line); }
+.qr-text { flex: 1; min-width: 12rem; display: flex; flex-direction: column; gap: .5rem; align-items: flex-start; }
+.qr-save { font: inherit; font-size: .9rem; padding: .45rem .9rem; border-radius: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
+footer { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .btn { transition: border-color .15s; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">AI/ML Engineer · San Diego</div>
+    <h1>Margi Pandya</h1>
+    <p class="pitch">I post-train and evaluate vision-language models for multi-image reasoning, and build tool-using agents and the inference systems that run them.</p>
+    <ul class="roles">
+      <li><b>AI Systems Engineer</b>, Akoncagua AI</li>
+      <li><b>Research Assistant</b>, Shang Data Lab, UC San Diego</li>
+      <li>M.S. Electrical &amp; Computer Engineering, UC San Diego ’26</li>
+    </ul>
+    <div class="tags"><span>SFT → GRPO / DPO</span><span>VLM reasoning</span><span>agentic eval</span><span>vLLM · NVFP4</span><span>DeepSpeed ZeRO-3</span></div>
+  </header>
+
+  <nav class="links" aria-label="Links">
+    <a class="btn primary" href="https://drive.google.com/file/d/11SdGBzajFmsGiJuqowwN4T6EcKsjbI7P/view" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 1.5V9h5.5L13 3.5ZM8 13h8v1.5H8V13Zm0 3.5h8V18H8v-1.5Z"/></svg>
+      <span class="label">Resume</span><span class="sub">PDF</span>
+    </a>
+    <a class="btn" href="https://www.linkedin.com/in/margipandya/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21H10V9.5Z"/></svg>
+      <span class="label">LinkedIn</span><span class="sub">/in/margipandya</span>
+    </a>
+    <a class="btn" href="https://margipandya27.github.io/MargiPandya/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-3a15.6 15.6 0 0 0-1.4-4.1A8 8 0 0 1 18.9 8ZM12 4c.8 1.1 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.9 1.9-4ZM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h3a15.6 15.6 0 0 0 1.4 4.1A8 8 0 0 1 5.1 16Zm3-8h-3a8 8 0 0 1 4.4-4.1A15.6 15.6 0 0 0 8.1 8ZM12 20c-.8-1.1-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.9-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.2 6.1A15.6 15.6 0 0 0 15.9 16h3a8 8 0 0 1-4.4 4.1Zm1.8-6.1a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4Z"/></svg>
+      <span class="label">Portfolio</span><span class="sub">github.io</span>
+    </a>
+    <a class="btn" href="https://github.com/margipandya27" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+      <span class="label">GitHub</span><span class="sub">margipandya27</span>
+    </a>
+    <a class="btn" href="https://drive.google.com/file/d/1KcDv_WLIbufTwqImiq3TWwwJMtrKBTWj/view?usp=drive_link" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h11a3 3 0 0 1 3 3v15l-4-2.5L11 21l-4-2.5L3 21V5a2 2 0 0 1 2-2Zm2 4v1.5h8V7H7Zm0 3.5V12h8v-1.5H7Zm0 3.5v1.5h5V14H7Z"/></svg>
+      <span class="label">ICIP 2025 paper</span><span class="sub">ContraFusionNet</span>
+    </a>
+  </nav>
+
+  <section aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <div class="contact">
+      <div class="row"><span class="k">Email</span><span class="v" id="email">mapandya@ucsd.edu</span><button class="copy" id="copy-email" data-target="email">Copy</button></div>
+      <div class="row"><span class="k">Phone</span><span class="v" id="phone">+1 858 257 7500</span><button class="copy" id="copy-phone" data-target="phone">Copy</button></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="work-h">
+    <h2 id="work-h">Selected work</h2>
+    <div class="work">
+      <a href="https://github.com/MargiPandya27/DPO-Alpaca-Post-Training" target="_blank" rel="noopener">
+        <span class="t">DPO Alpaca post-training pipeline</span>
+        <span class="d">QLoRA SFT, judge-generated preferences, offline vs. online DPO on Qwen1.5-1.8B.</span>
+        <span class="m">trl · DPO · Feb 2026</span>
+      </a>
+      <a href="https://github.com/MargiPandya27/BLIP2_Finetuned_BDD100k_VQA" target="_blank" rel="noopener">
+        <span class="t">BDD100k risk-assessment VQA &amp; BLIP-2</span>
+        <span class="d">Rule-augmented driving VQA dataset; 4-bit QLoRA on one consumer GPU, 86% accuracy.</span>
+        <span class="m">QLoRA · BLIP-2 · Nov 2025</span>
+      </a>
+      <a href="https://github.com/MargiPandya27/ContraFusionNet" target="_blank" rel="noopener">
+        <span class="t">ContraFusionNet</span>
+        <span class="d">Contrastive CNN–Transformer fusion for semantic segmentation. ICIP 2025 workshop.</span>
+        <span class="m">IIT Kanpur · 2023–24</span>
+      </a>
+      <a href="https://github.com/MargiPandya27/Image_to_TurtleGraphics" target="_blank" rel="noopener">
+        <span class="t">Image → Turtle code, multi-agent</span>
+        <span class="d">Agents for visual analysis, scene decomposition and code generation.</span>
+        <span class="m">Gemini API · 2025</span>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="qr-h" id="qr-section" hidden>
+    <h2 id="qr-h">Share this page</h2>
+    <div class="qr">
+      <canvas id="qr" width="264" height="264" aria-label="QR code for this page"></canvas>
+      <div class="qr-text">
+        <span class="note" id="qr-url"></span>
+        <button class="qr-save" id="qr-save" hidden>Save QR as PNG</button>
+        <span class="note" id="qr-status"></span>
+      </div>
+    </div>
+  </section>
+
+  <footer><a href="../" style="color:inherit">margipandya27.github.io/MargiPandya</a> · Updated Dec 2026</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+const PAGE_URL = "https://margipandya27.github.io/MargiPandya/links/";
+
+document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", () => {
+  const el = document.getElementById(b.dataset.target);
+  const text = el.textContent.replace(/ /g, b.dataset.target === "phone" ? "" : " ");
+  const done = () => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); };
+  const fallback = () => { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Selected"; };
+  try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+}));
+
+function drawQR(url) {
+  if (!url || typeof qrcode !== "function") return null;
+  const qr = qrcode(0, "M"); qr.addData(url); qr.make();
+  const n = qr.getModuleCount(), quiet = 4, scale = 12, size = (n + quiet * 2) * scale;
+  const big = document.createElement("canvas"); big.width = big.height = size;
+  const g = big.getContext("2d"); g.fillStyle = "#ffffff"; g.fillRect(0, 0, size, size); g.fillStyle = "#000000";
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) g.fillRect((c + quiet) * scale, (r + quiet) * scale, scale, scale);
+  const view = document.getElementById("qr"); const v = view.getContext("2d");
+  v.imageSmoothingEnabled = false; v.clearRect(0, 0, view.width, view.height); v.drawImage(big, 0, 0, view.width, view.height);
+  return big;
+}
+
+if (PAGE_URL) {
+  document.getElementById("qr-section").hidden = false;
+  document.getElementById("qr-url").textContent = PAGE_URL;
+  const big = drawQR(PAGE_URL);
+  if (big) {
+    const btn = document.getElementById("qr-save"); btn.hidden = false;
+    btn.addEventListener("click", () => {
+      const a = document.createElement("a");
+      a.href = big.toDataURL("image/png"); a.download = "margi-pandya-qr.png";
+      document.body.appendChild(a); a.click(); a.remove();
+    });
+  }
+}
+</script>
+</body>
+</html>
