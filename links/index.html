@@ -14,7 +14,7 @@
 body{margin:0;-webkit-text-size-adjust:100%}
 [hidden]{display:none!important}
 
-/* Layout: one narrow phone-first column; identity, then link stack, then work. */
+/* Layout: one narrow phone-first column; identity, then link stack. */
 :root {
   --bg: #f4f6fa;
   --surface: #ffffff;
@@ -41,11 +41,9 @@ body { background: var(--bg); color: var(--fg); font-family: var(--body); font-s
   display: flex; flex-direction: column; gap: 2rem; }
 
 header { display: flex; flex-direction: column; gap: .6rem; }
-.eyebrow { font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.4rem, 10vw, 3.2rem); line-height: 1; margin: 0; letter-spacing: -.02em; text-wrap: balance; }
-.pitch { margin: .2rem 0 0; font-size: 1.05rem; color: var(--fg); max-width: 32rem; }
-.roles { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .15rem; color: var(--muted); font-size: .92rem; }
-.roles b { color: var(--fg); font-weight: 600; }
+.pitch { margin: .2rem 0 0; font-size: 1.1rem; color: var(--fg); max-width: 32rem; }
+.more { margin: 0; color: var(--muted); font-size: .95rem; max-width: 32rem; }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .3rem; }
 .tags span { font-family: var(--mono); font-size: .75rem; padding: .2rem .55rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 
@@ -62,12 +60,6 @@ h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.4rem, 10v
 h2 { font-family: var(--display); font-weight: 500; font-size: 1.15rem; margin: 0 0 .7rem; }
 .note { font-size: .85rem; color: var(--muted); margin: .4rem 0 0; }
 
-.work { display: flex; flex-direction: column; }
-.work a { display: flex; flex-direction: column; gap: .1rem; padding: .75rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--fg); }
-.work a:hover .t { color: var(--accent); }
-.work .t { font-weight: 600; }
-.work .d { font-size: .9rem; color: var(--muted); }
-.work .m { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
 
 .qr { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
 .qr canvas { width: 148px; height: 148px; border-radius: 8px; background: #fff; padding: 8px; box-sizing: border-box; border: 1px solid var(--line); }
@@ -81,14 +73,11 @@ footer { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">AI/ML Engineer · San Diego</div>
     <h1>Margi Pandya</h1>
     <p class="pitch">I post-train and evaluate vision-language models for multi-image reasoning, and build tool-using agents and the inference systems that run them.</p>
-    <ul class="roles">
-      <li><b>AI Systems Engineer</b>, Akoncagua AI</li>
-      <li><b>Research Assistant</b>, Shang Data Lab, UC San Diego</li>
-      <li>M.S. Electrical &amp; Computer Engineering, UC San Diego ’26</li>
-    </ul>
+    <p class="more">At Akoncagua AI I build agentic evaluations and serving: I extended AEC-Bench with OCR-guided tool calls for reasoning over multi-document PDFs, and run NVFP4 inference on vLLM across 16 concurrent sandboxed agents. I also build LangGraph agents that find and repair broken government GIS endpoints.</p>
+    <p class="more">At UC San Diego's Shang Data Lab I work on multi-image reasoning in VLMs. I built the curation pipeline behind 25K chain-of-thought SFT and 50K RL training samples, run full-parameter SFT with DeepSpeed ZeRO-3 on A100 clusters, and track failure modes and reward hacking on benchmarks like MIRB and Mantis to guide reward modeling.</p>
+    <p class="more">I have an M.S. in Electrical and Computer Engineering from UC San Diego. Before that I built a production RAG pipeline on AWS Bedrock, and did computer vision research at IIT Kanpur that became an ICIP 2025 workshop paper.</p>
     <div class="tags"><span>SFT → GRPO / DPO</span><span>VLM reasoning</span><span>agentic eval</span><span>vLLM · NVFP4</span><span>DeepSpeed ZeRO-3</span></div>
   </header>
 
@@ -114,32 +103,6 @@ footer { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
       <span class="label">ICIP 2025 paper</span><span class="sub">ContraFusionNet</span>
     </a>
   </nav>
-
-  <section aria-labelledby="work-h">
-    <h2 id="work-h">Selected work</h2>
-    <div class="work">
-      <a href="https://github.com/MargiPandya27/DPO-Alpaca-Post-Training" target="_blank" rel="noopener">
-        <span class="t">DPO Alpaca post-training pipeline</span>
-        <span class="d">QLoRA SFT, judge-generated preferences, offline vs. online DPO on Qwen1.5-1.8B.</span>
-        <span class="m">trl · DPO · Feb 2026</span>
-      </a>
-      <a href="https://github.com/MargiPandya27/BLIP2_Finetuned_BDD100k_VQA" target="_blank" rel="noopener">
-        <span class="t">BDD100k risk-assessment VQA &amp; BLIP-2</span>
-        <span class="d">Rule-augmented driving VQA dataset; 4-bit QLoRA on one consumer GPU, 86% accuracy.</span>
-        <span class="m">QLoRA · BLIP-2 · Nov 2025</span>
-      </a>
-      <a href="https://github.com/MargiPandya27/ContraFusionNet" target="_blank" rel="noopener">
-        <span class="t">ContraFusionNet</span>
-        <span class="d">Contrastive CNN–Transformer fusion for semantic segmentation. ICIP 2025 workshop.</span>
-        <span class="m">IIT Kanpur · 2023–24</span>
-      </a>
-      <a href="https://github.com/MargiPandya27/Image_to_TurtleGraphics" target="_blank" rel="noopener">
-        <span class="t">Image → Turtle code, multi-agent</span>
-        <span class="d">Agents for visual analysis, scene decomposition and code generation.</span>
-        <span class="m">Gemini API · 2025</span>
-      </a>
-    </div>
-  </section>
 
   <section aria-labelledby="qr-h" id="qr-section" hidden>
     <h2 id="qr-h">Share this page</h2>
