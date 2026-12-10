@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Margi Pandya: AI/ML engineer working on VLM post-training, agentic systems and inference. Resume, LinkedIn, GitHub and contact.">
+<meta name="description" content="Margi Pandya: AI/ML engineer working on VLM post-training, agentic systems and inference. Resume, LinkedIn, GitHub and paper.">
 <link rel="canonical" href="https://margipandya27.github.io/MargiPandya/links/">
 <link rel="icon" href="../images/photo_final1.jpg">
 <title>Margi Pandya</title>
@@ -14,7 +14,7 @@
 body{margin:0;-webkit-text-size-adjust:100%}
 [hidden]{display:none!important}
 
-/* Layout: one narrow phone-first column; identity, then link stack, then contact, then work. */
+/* Layout: one narrow phone-first column; identity, then link stack, then work. */
 :root {
   --bg: #f4f6fa;
   --surface: #ffffff;
@@ -53,18 +53,13 @@ h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.4rem, 10v
 .btn { display: flex; align-items: center; gap: .85rem; padding: .9rem 1rem; border-radius: 12px; text-decoration: none;
   background: var(--surface); color: var(--fg); border: 1px solid var(--line); font-weight: 500; font: inherit; cursor: pointer; width: 100%; text-align: left; }
 .btn:hover { border-color: var(--accent); }
-.btn:focus-visible, .copy:focus-visible, .qr-save:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn:focus-visible, .qr-save:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
 .btn svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
 .btn .label { flex: 1; min-width: 0; font-weight: 500; }
 .btn .sub { font-family: var(--mono); font-size: .75rem; opacity: .75; }
 
 h2 { font-family: var(--display); font-weight: 500; font-size: 1.15rem; margin: 0 0 .7rem; }
-.contact { display: flex; flex-direction: column; gap: .5rem; }
-.row { display: flex; align-items: center; gap: .75rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
-.row .k { font-family: var(--mono); font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); width: 3.6rem; flex: none; }
-.row .v { flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: all; font-variant-numeric: tabular-nums; }
-.copy { font: inherit; font-size: .8rem; padding: .3rem .7rem; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--accent); cursor: pointer; }
 .note { font-size: .85rem; color: var(--muted); margin: .4rem 0 0; }
 
 .work { display: flex; flex-direction: column; }
@@ -120,14 +115,6 @@ footer { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
     </a>
   </nav>
 
-  <section aria-labelledby="contact-h">
-    <h2 id="contact-h">Contact</h2>
-    <div class="contact">
-      <div class="row"><span class="k">Email</span><span class="v" id="email">mapandya@ucsd.edu</span><button class="copy" id="copy-email" data-target="email">Copy</button></div>
-      <div class="row"><span class="k">Phone</span><span class="v" id="phone">+1 858 257 7500</span><button class="copy" id="copy-phone" data-target="phone">Copy</button></div>
-    </div>
-  </section>
-
   <section aria-labelledby="work-h">
     <h2 id="work-h">Selected work</h2>
     <div class="work">
@@ -172,14 +159,6 @@ footer { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
 const PAGE_URL = "https://margipandya27.github.io/MargiPandya/links/";
-
-document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", () => {
-  const el = document.getElementById(b.dataset.target);
-  const text = el.textContent.replace(/ /g, b.dataset.target === "phone" ? "" : " ");
-  const done = () => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); };
-  const fallback = () => { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Selected"; };
-  try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
-}));
 
 function drawQR(url) {
   if (!url || typeof qrcode !== "function") return null;
